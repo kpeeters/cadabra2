@@ -15,31 +15,31 @@ set(DC         ${CMAKE_SOURCE_DIR}/client_server/cadabra2html.cc ${CMAKE_SOURCE_
 # Sample/tutorial notebooks.
 
 set(TUTORIALS
-  quickstart
-  beginners
-  tensor_monomials
-  calculus
-  for_previous_users
-  converge
-  fierz
-  variational_derivatives
-  gamma_matrix_algebra
-  poincare_algebra
-  string_states
-  bianchi_identities
-  supergravity
-  automatic_multiterm
-  sphere
-  schwarzschild
-  frw
-  kerr
-  kerr_newman_cos
-  exterior
-  kaluza_klein
-  plotting
-  scalar_manipulations
+  tut_quickstart
+  tut_beginners
+  tut_tensor_monomials
+  tut_calculus
+  tut_for_previous_users
+  tut_converge
+  tut_fierz
+  tut_variational_derivatives
+  tut_gamma_matrix_algebra
+  tut_poincare_algebra
+  tut_string_states
+  tut_bianchi_identities
+  tut_supergravity
+  tut_automatic_multiterm
+  tut_sphere
+  tut_schwarzschild
+  tut_frw
+  tut_kerr
+  tut_kerr_newman_cos
+  tut_exterior
+  tut_kaluza_klein
+  tut_plotting
+  tut_scalar_manipulations
 
-  input_format
+  ref_input_format
   ref_printing
   ref_patterns
   ref_numerical
@@ -67,7 +67,7 @@ set(TUTORIALS
 
 # The Book
 set(BOOK_PARTS
-   input_format
+   ref_input_format
    ref_printing
    ref_patterns
    ref_numerical

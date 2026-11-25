@@ -157,7 +157,7 @@ jobs:
         for path in sorted(glob.glob("colab/*.ipynb")):
             nb = nbformat.read(path, as_version=4)
             try:
-                # Per cell; some tutorials (e.g. kerr_newman_cos) have
+                # Per cell; some tutorials (e.g. tut_kerr_newman_cos) have
                 # cells which take several minutes.
                 NotebookClient(nb, timeout=1200, kernel_name="python3").execute()
                 print("ok     ", path)

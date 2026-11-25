@@ -230,7 +230,7 @@ if __name__=="__main__":
     # folder of the Cadabra repository.
     cdb = CadabraRemote()
     cdb.start()
-    cdb.open("../examples/schwarzschild.cnb")
+    cdb.open("../examples/tut_schwarzschild.cnb")
     time.sleep(1)
     print("Notebook loaded")
     cdb.run_all_cells()

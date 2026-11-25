@@ -40,19 +40,19 @@ set(CNBIN   ${CMAKE_SOURCE_DIR}/examples)
 set(CDBOUT  ${CMAKE_BINARY_DIR}/tests)
 set(DC      ${CMAKE_SOURCE_DIR}/client_server/cadabra2html.cc ${CMAKE_SOURCE_DIR}/core/DataCell.hh ${CMAKE_SOURCE_DIR}/core/DataCell.cc)
 set(NBTESTS
-  quickstart
-  beginners
-  tensor_monomials
-  for_previous_users
-  converge
-  fierz
-  gamma_matrix_algebra
-  poincare_algebra
-  string_states
-  bianchi_identities
-  schwarzschild
-  kaluza_klein
-  scalar_manipulations
+  tut_quickstart
+  tut_beginners
+  tut_tensor_monomials
+  tut_for_previous_users
+  tut_converge
+  tut_fierz
+  tut_gamma_matrix_algebra
+  tut_poincare_algebra
+  tut_string_states
+  tut_bianchi_identities
+  tut_schwarzschild
+  tut_kaluza_klein
+  tut_scalar_manipulations
   )
 foreach(NBTEST ${NBTESTS})
   add_custom_command(OUTPUT  ${CDBOUT}/${NBTEST}.cdb
