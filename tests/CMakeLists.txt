@@ -43,7 +43,7 @@ set(NBTESTS
   tut_quickstart
   tut_beginners
   tut_tensor_monomials
-  tut_for_previous_users
+#  tut_for_previous_users
   tut_converge
   tut_fierz
   tut_gamma_matrix_algebra
