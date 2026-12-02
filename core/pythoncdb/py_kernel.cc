@@ -104,8 +104,10 @@ namespace cadabra {
 		// pull that into the interpreter scope in the 'cadabra2_default.py' file.
 		pybind11::enum_<Kernel::scalar_backend_t>(m, "scalar_backend_t")
 			.value("sympy", Kernel::scalar_backend_t::sympy)
-			.value("mathematica", Kernel::scalar_backend_t::mathematica)
-			.export_values();
+			.value("mathematica", Kernel::scalar_backend_t::mathematica);
+		// No export_values() here: that would put a 'sympy' name in the
+		// cadabra2 module, and 'from cadabra2 import *' would then shadow
+		// the sympy module itself. Use 'scalar_backend_t.sympy' instead.
 
 		pybind11::enum_<Kernel::warn_t>(m, "warn_t")
 			.value("notset", Kernel::warn_t::notset)
